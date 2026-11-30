@@ -6,12 +6,14 @@ class Kestrel < Formula
   license "MIT"
 
   depends_on arch: :arm64
-  depends_on :macos
+  depends_on macos: :tahoe
 
   def install
-    system "swift", "build", "-c", "release", "--disable-sandbox"
+    system "swift", "build", "-c", "release", "--disable-sandbox",
+                  "--config-path", buildpath/".swiftpm-configuration",
+                  "--security-path", buildpath/".swiftpm-security"
     bin.install ".build/release/kestrel"
-    system "codesign", "--entitlements", "Kestrel.entitlements", "--force", "-s", "-", "#{bin}/kestrel"
+    system "codesign", "--entitlements", "Kestrel.entitlements", "--force", "-s", "-", bin/"kestrel"
   end
 
   test do

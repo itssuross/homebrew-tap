@@ -1,4 +1,6 @@
-# Kestrel Homebrew tap
+# Homebrew tap
+
+## Kestrel
 
 Kestrel runs ARM64 kernels and firmware on Apple Silicon Macs with macOS 26
 or later. The formula builds from source using Swift 6.2 or later and the
@@ -26,3 +28,29 @@ codesign -d --entitlements - "$(brew --prefix kestrel)/bin/kestrel"
 
 See the [Kestrel repository](https://github.com/itssuross/kestrel) for usage
 and the engineering manual.
+
+## Axiom
+
+Axiom is a native code editor for Apple Silicon Macs with macOS 26 or later.
+The formula builds from source using Xcode 27 or later, which includes Swift 6.4
+or later.
+
+With Homebrew 7 or later, run `brew trust --formula itssuross/tap/axiom`
+before installing.
+
+```sh
+brew install itssuross/tap/axiom
+```
+
+```sh
+brew upgrade axiom
+```
+
+Run `axiom` from the terminal or open the installed app bundle.
+
+```sh
+open "$(brew --prefix axiom)/Axiom.app"
+```
+
+See the [Axiom repository](https://github.com/itssuross/axiom) for usage
+and configuration.

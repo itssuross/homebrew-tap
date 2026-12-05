@@ -1,4 +1,11 @@
-# Homebrew tap
+# Official itssuross Homebrew tap
+
+This is the official Homebrew tap for itssuross macOS software. The tap
+currently offers Axiom and Kestrel for Apple Silicon Macs.
+
+```sh
+brew tap itssuross/tap
+```
 
 ## Kestrel
 
@@ -10,7 +17,7 @@ With Homebrew 7 or later, run `brew trust --formula itssuross/tap/kestrel`
 before installing.
 
 ```sh
-brew tap itssuross/tap && brew install kestrel
+brew install itssuross/tap/kestrel
 ```
 
 ```sh

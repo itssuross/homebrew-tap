@@ -1,15 +1,19 @@
-# Kestrel Homebrew tap
+# Official itssuross Homebrew tap
 
-1. Download the GitHub tag source tarball for the new Kestrel release from
-   `https://github.com/itssuross/kestrel/archive/refs/tags/<tag>.tar.gz`.
-   Run `shasum -a 256` on that file and use its digest in the formula.
-2. Update `url`, `sha256`, and the version assertion in `Formula/kestrel.rb`.
-   Preserve the post-install `codesign --entitlements Kestrel.entitlements`
-   step and the test for `com.apple.security.hypervisor`.
-3. Run `brew audit --strict itssuross/tap/kestrel` against the updated formula
-   on an Apple Silicon Mac. Install or upgrade from the updated formula and
-   run `brew test kestrel`.
-4. Stage only `Formula/kestrel.rb` with `git add Formula/kestrel.rb` and commit
-   it with a Conventional Commit such as `feat(kestrel): update to 1.1.0`.
-   Commit any documentation changes individually. Push the formula update and
-   repeat the audit and test against the live tap.
+This tap contains formulas for itssuross macOS software, including Axiom and
+Kestrel. Keep each formula in `Formula/` and document its installation and
+platform requirements in the README.
+
+1. Download the tagged GitHub source archive for the formula's project. Run
+   `shasum -a 256` on the archive and use that digest in the formula.
+2. Update the formula's `url`, `sha256`, and version assertion. Preserve
+   project-specific build, signing, and test requirements. Kestrel requires
+   signing with `Kestrel.entitlements` and testing for
+   `com.apple.security.hypervisor`.
+3. On an Apple Silicon Mac, run
+   `brew audit --strict --online itssuross/tap/<formula>`. Install or upgrade
+   from the updated formula, run `brew test itssuross/tap/<formula>`, and run
+   `brew audit --strict` for the tap's formulas.
+4. Commit each formula or documentation file separately with a Conventional
+   Commit. Use plain prose without em dashes. Push the updates and repeat
+   the audit and test against the live tap.

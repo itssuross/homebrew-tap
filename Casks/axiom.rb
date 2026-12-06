@@ -1,6 +1,6 @@
 cask "axiom" do
-  version "1.3.1"
-  sha256 "d39b2be5883885bfab2afc3163ed3321c30dfbd21532b5767d0f7a98c24cdf18"
+  version "1.3.2"
+  sha256 "e9ff6e90c11be693795a8b13778be7c092d0f6c7324f8e6690611daf5f604cbf"
 
   url "https://github.com/itssuross/axiom/releases/download/v#{version}/Axiom-#{version}-arm64.zip"
   name "Axiom"

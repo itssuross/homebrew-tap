@@ -39,25 +39,20 @@ and the engineering manual.
 ## Axiom
 
 Axiom is a native code editor for Apple Silicon Macs with macOS 26 or later.
-The formula builds from source using Xcode 27 or later, which includes Swift 6.4
-or later.
+The cask installs the prebuilt app at `/Applications/Axiom.app` and links
+`axiom` into Homebrew's bin directory on your PATH.
 
-With Homebrew 7 or later, run `brew trust --formula itssuross/tap/axiom`
-before installing.
-
-```sh
-brew install itssuross/tap/axiom
-```
+With Homebrew 7 or later, run `brew trust --cask itssuross/tap/axiom`
+before installing. If you installed Axiom from the formula, run
+`brew uninstall --formula axiom` before installing the cask.
 
 ```sh
-brew upgrade axiom
+brew install --cask axiom
+axiom --version
 ```
 
-Run `axiom` from the terminal or open the installed app bundle.
-
-```sh
-open "$(brew --prefix axiom)/Axiom.app"
-```
+To upgrade, run `brew upgrade --cask axiom`. Open Axiom from Applications
+or run `axiom` in a terminal.
 
 See the [Axiom repository](https://github.com/itssuross/axiom) for usage
 and configuration.

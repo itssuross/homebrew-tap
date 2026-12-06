@@ -1,8 +1,8 @@
 class Axiom < Formula
   desc "Native code editor for Apple Silicon Macs"
   homepage "https://github.com/itssuross/axiom"
-  url "https://github.com/itssuross/axiom/archive/refs/tags/v1.2.0.tar.gz"
-  sha256 "05af965b51bef0bee7181077bb5971a663cf8d56f17f1ab074a5f0a585b482cc"
+  url "https://github.com/itssuross/axiom/archive/refs/tags/v1.2.1.tar.gz"
+  sha256 "d775987923840f602438db317b3eeeb738eb12c7ad80454c4c2460bd53c1a99b"
   license "MIT"
   head "https://github.com/itssuross/axiom.git", branch: "main"
 
@@ -27,6 +27,6 @@ class Axiom < Formula
   end
 
   test do
-    assert_match "Axiom 1.2.0", shell_output("#{bin}/axiom --version")
+    assert_match "Axiom 1.2.1", shell_output("#{bin}/axiom --version")
   end
 end
